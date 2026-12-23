@@ -1,0 +1,8 @@
+pandas==3.1.2
+numpy==2.4.6
+psycopg[binary]==3.3.11
+openpyxl==3.1.5
+pytest==9.2.0
+scikit-learn==1.9.1
+ortools==9.15.6755
+threadpoolctl==3.8.0

@@ -1,0 +1,5 @@
+data/*.csv
+tableau/data/
+.venv/
+__pycache__/
+.pytest_cache/

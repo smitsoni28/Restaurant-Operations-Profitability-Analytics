@@ -1,0 +1,31 @@
+category,product,units,revenue,category_rank
+Burgers,Double Beef Burgers,23274,198783.96,1
+Burgers,Classic Beef Burgers,15689,110719.12,2
+Burgers,Cheese Burgers,12453,92810.78,3
+Burgers,Mushroom Burgers,10844,83207.54,4
+Burgers,BBQ Beef Burgers,8826,69951.77,5
+Burgers,Garden Burgers,7131,56561.78,6
+Drinks,Fresh Juice Drinks,30527,97730.85,1
+Drinks,Cola Drinks,20631,54642.32,2
+Drinks,Lemonade Drinks,16573,46303.34,3
+Drinks,Iced Tea Drinks,14166,40787.66,4
+Drinks,Orange Soda Drinks,11021,32719.12,5
+Drinks,Sparkling Water Drinks,9086,26955.24,6
+Fries,Loaded Fries Fries,28430,115269.68,1
+Fries,Classic Fries Fries,18659,62665.75,2
+Fries,Garlic Fries Fries,15075,53419.28,3
+Fries,Paprika Fries Fries,13319,48476.75,4
+Fries,Herb Fries Fries,10336,38916.68,5
+Fries,Sweet Potato Fries Fries,8544,32118.60,6
+Meals,Steak Plate Meals,18822,241060.62,1
+Meals,Chicken Plate Meals,12523,132624.52,2
+Meals,Rice Bowl Meals,10120,113121.14,3
+Meals,Falafel Bowl Meals,8741,100659.42,4
+Meals,Veggie Plate Meals,6946,82453.93,5
+Meals,BBQ Plate Meals,5700,67488.92,6
+Wraps,Chicken Caesar Wraps,16182,129291.17,1
+Wraps,Grilled Chicken Wraps,10805,71676.02,2
+Wraps,Falafel Wraps,8903,62082.67,3
+Wraps,Roasted Veg Wraps,7776,55925.89,4
+Wraps,BBQ Chicken Wraps,6124,45491.15,5
+Wraps,Spiced Beef Wraps,5060,37550.68,6

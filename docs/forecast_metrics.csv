@@ -1,0 +1,7 @@
+model,target,mae,wape,phase,selected
+eight_week_mean,orders,2.5656702898550723,0.28115412380436744,validation,True
+eight_week_mean,items,10.769845191040844,0.30180219678789,validation,True
+hist_gradient_boosting,orders,2.6109206549313466,0.2861127994358985,validation,False
+hist_gradient_boosting,items,10.838055286415049,0.3037136408487732,validation,False
+eight_week_mean,orders,2.502470355731225,0.2946023498390787,test,True
+eight_week_mean,items,10.754240777338604,0.32265910663109004,test,True

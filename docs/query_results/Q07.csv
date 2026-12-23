@@ -1,0 +1,31 @@
+product,category,units,product_margin,high_popularity,high_margin,quadrant
+Fresh Juice Drinks,Drinks,30527,0.66590536867324903037,t,t,Star
+Loaded Fries Fries,Fries,28430,0.71123402841059331474,t,t,Star
+Double Beef Burgers,Burgers,23274,0.47332658631008256401,t,f,Plowhorse
+Cola Drinks,Drinks,20631,0.67333269517106887116,t,t,Star
+Steak Plate Meals,Meals,18822,0.41651160018587855619,t,f,Plowhorse
+Classic Fries Fries,Fries,18659,0.71711385763355580999,t,t,Star
+Lemonade Drinks,Drinks,16573,0.68074247579116322926,t,t,Star
+Chicken Caesar Wraps,Wraps,16182,0.55197006802552718797,t,t,Star
+Classic Beef Burgers,Burgers,15689,0.48728327272651733504,t,f,Plowhorse
+Garlic Fries Fries,Fries,15075,0.72291094338972745421,t,t,Star
+Iced Tea Drinks,Drinks,14166,0.68804137422936250817,t,t,Star
+Paprika Fries Fries,Fries,13319,0.72826375557354814421,t,t,Star
+Chicken Plate Meals,Meals,12523,0.43280705586719559852,t,f,Plowhorse
+Cheese Burgers,Burgers,12453,0.50212113046566357917,t,f,Plowhorse
+Orange Soda Drinks,Drinks,11021,0.69560145767979089902,t,t,Star
+Mushroom Burgers,Burgers,10844,0.51596492716885993745,f,f,Dog
+Grilled Chicken Wraps,Wraps,10805,0.56441241680271867774,f,t,Puzzle
+Herb Fries Fries,Fries,10336,0.73438659166198144343,f,t,Puzzle
+Rice Bowl Meals,Meals,10120,0.44951617991119962193,f,f,Dog
+Sparkling Water Drinks,Drinks,9086,0.70290436909484018692,f,t,Puzzle
+Falafel Wraps,Wraps,8903,0.57511242417569991755,f,t,Puzzle
+BBQ Beef Burgers,Burgers,8826,0.53127135962392374060,f,f,Dog
+Falafel Bowl Meals,Meals,8741,0.46560198262616653265,f,f,Dog
+Sweet Potato Fries Fries,Fries,8544,0.73995103398031047430,f,t,Puzzle
+Roasted Veg Wraps,Wraps,7776,0.58690512969932172738,f,t,Puzzle
+Garden Burgers,Burgers,7131,0.54593789426358222814,f,f,Dog
+Veggie Plate Meals,Meals,6946,0.48230270059898903545,f,f,Dog
+BBQ Chicken Wraps,Wraps,6124,0.59894587698926054848,f,t,Puzzle
+BBQ Plate Meals,Meals,5700,0.49784299556134547715,f,f,Dog
+Spiced Beef Wraps,Wraps,5060,0.61022672984883362964,f,t,Puzzle
